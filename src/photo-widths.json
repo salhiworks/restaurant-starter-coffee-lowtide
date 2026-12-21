@@ -1,0 +1,180 @@
+{
+  "photos/hero.jpg": [
+    480,
+    720,
+    960,
+    1280,
+    1600
+  ],
+  "photos/share.jpg": [],
+  "photos/latte.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/espresso.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/cortado.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/cappuccino.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/lowtide.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/mocha.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/americano.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/drip.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/pour-over.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/cold-brew.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/shaken.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/chai.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/matcha.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/hot-chocolate.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/tea.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/croissant.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/morning-bun.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/cardamom-knot.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/scone.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/banana-bread.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/cookie.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/egg-sandwich.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/bagel.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/avocado-toast.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/oats.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/beans.jpg": [
+    320,
+    480,
+    720,
+    960
+  ],
+  "photos/espresso-pull.jpg": [
+    640,
+    960,
+    1280,
+    1600,
+    2000
+  ],
+  "photos/room.jpg": [
+    640,
+    960,
+    1280,
+    1600,
+    2000
+  ]
+}

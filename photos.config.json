@@ -1,0 +1,423 @@
+{
+ "note": "Crops for scripts/process-photos.mjs. Masters live outside git in masters/coffee-lowtide (see PHOTOS.md). Every photo here was generated with AI on the owner's Higgsfield account; a real coffee bar replaces them with its own.",
+ "photos": [
+  {
+   "name": "hero",
+   "master": "generated/hero",
+   "ratio": "4:5",
+   "width": 1600,
+   "widths": [
+    480,
+    720,
+    960,
+    1280,
+    1600
+   ],
+   "avif": true,
+   "alt": "A plain white paper coffee cup with a black lid, photographed straight on against pale grey"
+  },
+  {
+   "name": "share",
+   "master": "generated/hero",
+   "ratio": "40:21",
+   "width": 1200,
+   "position": "centre",
+   "widths": [],
+   "alt": "A plain white paper coffee cup with a black lid on pale grey"
+  },
+  {
+   "name": "latte",
+   "master": "generated/latte",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "A latte with a rosetta of latte art in a white cup and saucer on a pale travertine counter"
+  },
+  {
+   "name": "espresso",
+   "master": "generated/espresso",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "A double espresso with tiger-striped crema in a small white cup, a glass of sparkling water beside it"
+  },
+  {
+   "name": "cortado",
+   "master": "generated/cortado",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "A cortado with a small heart of latte art in a short clear glass on pale stone"
+  },
+  {
+   "name": "cappuccino",
+   "master": "generated/cappuccino",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "A cappuccino with a tall dome of foam and a dusting of cocoa in a white cup and saucer"
+  },
+  {
+   "name": "lowtide",
+   "master": "generated/lowtide",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "A pale oat-milk latte with a tulip of latte art, flakes of sea salt and a few lavender buds on the foam"
+  },
+  {
+   "name": "mocha",
+   "master": "generated/mocha",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "A mocha with lines of dark chocolate drizzled across the foam, in a white cup and saucer"
+  },
+  {
+   "name": "americano",
+   "master": "generated/americano",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "An americano with a thin ring of golden crema in a white cup and saucer"
+  },
+  {
+   "name": "drip",
+   "master": "generated/drip",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "Black drip coffee filled to just under the rim of a white diner mug"
+  },
+  {
+   "name": "pour-over",
+   "master": "generated/pour-over",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "A white ceramic cone dripper with a paper filter on a glass carafe of dark brewed coffee"
+  },
+  {
+   "name": "cold-brew",
+   "master": "generated/cold-brew",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "Cold brew over large clear ice cubes in a tall glass, amber where the light passes through"
+  },
+  {
+   "name": "shaken",
+   "master": "generated/shaken",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "Foamy shaken espresso over ice with oat milk swirling down through it, in a tall glass"
+  },
+  {
+   "name": "chai",
+   "master": "generated/chai",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "A chai latte with a rosetta and a dusting of cinnamon, a star anise on the stone beside the saucer"
+  },
+  {
+   "name": "matcha",
+   "master": "generated/matcha",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "A jade-green matcha latte with a white heart of milk in a white cup and saucer"
+  },
+  {
+   "name": "hot-chocolate",
+   "master": "generated/hot-chocolate",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "Dark glossy hot chocolate in a white cup and saucer, a square of chocolate beside it"
+  },
+  {
+   "name": "tea",
+   "master": "generated/tea",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "A small round white teapot and a handleless cup of amber tea on pale stone"
+  },
+  {
+   "name": "croissant",
+   "master": "generated/croissant",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "A golden butter croissant on a square of white bakery paper"
+  },
+  {
+   "name": "morning-bun",
+   "master": "generated/morning-bun",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "A tall spiral morning bun glistening with cinnamon sugar on white bakery paper"
+  },
+  {
+   "name": "cardamom-knot",
+   "master": "generated/cardamom-knot",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "A glazed cardamom knot sprinkled with pearl sugar on white bakery paper"
+  },
+  {
+   "name": "scone",
+   "master": "generated/scone",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "A triangular berry scone with a thin lemon glaze on white bakery paper"
+  },
+  {
+   "name": "banana-bread",
+   "master": "generated/banana-bread",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "A thick slice of banana-walnut bread with a dark crust on white bakery paper"
+  },
+  {
+   "name": "cookie",
+   "master": "generated/cookie",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "A large oat cookie with melted dark chocolate and flakes of salt on pale stone"
+  },
+  {
+   "name": "egg-sandwich",
+   "master": "generated/egg-sandwich",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "A folded egg, melted cheddar and chive aioli on a toasted English muffin"
+  },
+  {
+   "name": "bagel",
+   "master": "generated/bagel",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "Two everything-bagel halves with cream cheese, smoked salmon, capers, red onion and dill on a white plate"
+  },
+  {
+   "name": "avocado-toast",
+   "master": "generated/avocado-toast",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "Grilled sourdough with smashed avocado and chili crisp, a lemon wedge beside it, on a white plate"
+  },
+  {
+   "name": "oats",
+   "master": "generated/oats",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "A white bowl of steel-cut oats with blueberries, toasted walnuts and brown sugar"
+  },
+  {
+   "name": "beans",
+   "master": "generated/beans",
+   "ratio": "1:1",
+   "width": 960,
+   "widths": [
+    320,
+    480,
+    720,
+    960
+   ],
+   "avif": true,
+   "alt": "A plain kraft-paper coffee bag with a few roasted beans in front of it on pale stone"
+  },
+  {
+   "name": "espresso-pull",
+   "master": "generated/espresso-pull",
+   "ratio": "3:2",
+   "width": 2000,
+   "widths": [
+    640,
+    960,
+    1280,
+    1600,
+    2000
+   ],
+   "avif": true,
+   "alt": "Espresso pouring from a bottomless portafilter into a small glass, crema forming"
+  },
+  {
+   "name": "room",
+   "master": "generated/room",
+   "ratio": "3:2",
+   "width": 2000,
+   "widths": [
+    640,
+    960,
+    1280,
+    1600,
+    2000
+   ],
+   "avif": true,
+   "alt": "A long travertine espresso bar with white tile, slate-blue stools and rain on the big window"
+  }
+ ]
+}

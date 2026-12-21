@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- These words match the content defaults (src/content/schema.ts) and the coffee bar's settings.
+         A real coffee bar changes them here once, before its first deploy (CUSTOMIZE.md). -->
+    <title>Lowtide Coffee Bar — Espresso and pour-over in Fremont, Seattle</title>
+    <meta name="description" content="A Fremont espresso bar where every cup is marked before it is made. Order ahead online for pickup or delivery in Seattle.">
+    <meta name="theme-color" content="#d4cfcb">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Lowtide Coffee Bar">
+    <meta property="og:title" content="Lowtide Coffee Bar — marked on the cup, pulled to order">
+    <meta property="og:description" content="Espresso, pour-over and the bakery case in Fremont, Seattle. Order ahead for pickup or delivery.">
+    <meta property="og:image" content="/photos/share.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="A plain white paper coffee cup with a black lid on a pale grey background">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <!-- The marked cup at the top of the home page is the largest picture: fetch it first. -->
+    <link rel="preload" as="image" type="image/avif" href="/photos/hero.960w.avif" imagesrcset="/photos/hero.480w.avif 480w, /photos/hero.720w.avif 720w, /photos/hero.960w.avif 960w, /photos/hero.1280w.avif 1280w, /photos/hero.1600w.avif 1600w" imagesizes="(min-width: 1440px) 600px, (min-width: 960px) 42vw, (min-width: 640px) 80vw, 130vw" fetchpriority="high">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "CafeOrCoffeeShop",
+        "name": "Lowtide Coffee Bar",
+        "servesCuisine": ["Coffee", "Bakery"],
+        "telephone": "+1-206-555-0148",
+        "email": "hello@lowtide-coffee.example",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "3418 Tidewater Lane N",
+          "addressLocality": "Seattle",
+          "addressRegion": "WA",
+          "postalCode": "98103",
+          "addressCountry": "US"
+        },
+        "acceptsReservations": false,
+        "hasMenu": "/#menu"
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

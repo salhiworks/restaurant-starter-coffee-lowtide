@@ -1,0 +1,2224 @@
+{
+  "format": "restaurant-engine-demo-fixture@1",
+  "source": "Snapshot of restaurant_admin_get_menu / _get_settings / _get_configuration from a local engine database configured by scripts/snapshot-fixture.mjs (fictional data).",
+  "menu": {
+    "locale": "en-US",
+    "currency": "USD",
+    "exponent": 2,
+    "revision": 1,
+    "timeZone": "America/Los_Angeles",
+    "allergens": [
+      {
+        "code": "gluten",
+        "label": "Cereals containing gluten",
+        "usedBy": 10,
+        "builtin": true
+      },
+      {
+        "code": "crustaceans",
+        "label": "Crustaceans",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "eggs",
+        "label": "Eggs",
+        "usedBy": 7,
+        "builtin": true
+      },
+      {
+        "code": "fish",
+        "label": "Fish",
+        "usedBy": 1,
+        "builtin": true
+      },
+      {
+        "code": "peanuts",
+        "label": "Peanuts",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "soybeans",
+        "label": "Soybeans",
+        "usedBy": 3,
+        "builtin": true
+      },
+      {
+        "code": "milk",
+        "label": "Milk",
+        "usedBy": 18,
+        "builtin": true
+      },
+      {
+        "code": "nuts",
+        "label": "Tree nuts",
+        "usedBy": 13,
+        "builtin": true
+      },
+      {
+        "code": "celery",
+        "label": "Celery",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "mustard",
+        "label": "Mustard",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "sesame",
+        "label": "Sesame",
+        "usedBy": 2,
+        "builtin": true
+      },
+      {
+        "code": "sulphites",
+        "label": "Sulphur dioxide and sulphites",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "lupin",
+        "label": "Lupin",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "molluscs",
+        "label": "Molluscs",
+        "usedBy": 0,
+        "builtin": true
+      }
+    ],
+    "categories": [
+      {
+        "id": "7c83347a-d9c2-4de8-a363-98a3964776d9",
+        "name": "Espresso",
+        "items": [
+          {
+            "id": "604a51d7-acfb-47af-bd70-7c35fc279832",
+            "name": "Espresso",
+            "image": "photos/espresso.jpg",
+            "price": 325,
+            "visible": true,
+            "groupIds": [
+              "95e0f860-a06d-4f31-ad2a-3c98295e65c0",
+              "81a4ad96-d2d7-4069-8682-f04f8ce40269"
+            ],
+            "variants": [],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-21T14:58:40.927Z",
+            "categoryId": "7c83347a-d9c2-4de8-a363-98a3964776d9",
+            "description": "A double shot, short and syrupy, with a glass of sparkling water.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "ef45af13-5e10-42f7-9aec-6871b90eef69",
+            "name": "Cortado",
+            "image": "photos/cortado.jpg",
+            "price": 450,
+            "visible": true,
+            "groupIds": [
+              "95e0f860-a06d-4f31-ad2a-3c98295e65c0",
+              "375fafb5-4c7a-4ccc-bdbb-4ec44c78e7c0"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "nuts",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:58:40.945Z",
+            "categoryId": "7c83347a-d9c2-4de8-a363-98a3964776d9",
+            "description": "Two shots cut with the same amount of warm milk, in a small glass.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "6197e151-4c96-471e-bb44-59fd349b5d26",
+            "name": "Cappuccino",
+            "image": "photos/cappuccino.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "95e0f860-a06d-4f31-ad2a-3c98295e65c0",
+              "81a4ad96-d2d7-4069-8682-f04f8ce40269",
+              "375fafb5-4c7a-4ccc-bdbb-4ec44c78e7c0",
+              "5097ce51-4787-4edc-a9e8-07f46c2b4226"
+            ],
+            "variants": [
+              {
+                "id": "da017a79-e4df-44bc-9c62-d3a50073cafb",
+                "name": "8 oz",
+                "price": 450,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "d902bd0f-3839-4ac3-a593-0f71ac28891f",
+                "name": "12 oz",
+                "price": 500,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "nuts",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:58:40.953Z",
+            "categoryId": "7c83347a-d9c2-4de8-a363-98a3964776d9",
+            "description": "Equal parts espresso, steamed milk and deep foam.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "f864cc87-5c03-4632-ad13-410b3265aa45",
+            "name": "Latte",
+            "image": "photos/latte.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "95e0f860-a06d-4f31-ad2a-3c98295e65c0",
+              "81a4ad96-d2d7-4069-8682-f04f8ce40269",
+              "ed7a2950-49f3-4528-86db-8baeff1dda2c",
+              "375fafb5-4c7a-4ccc-bdbb-4ec44c78e7c0",
+              "3276f414-8aae-4c6b-879d-58def721df8c",
+              "5097ce51-4787-4edc-a9e8-07f46c2b4226"
+            ],
+            "variants": [
+              {
+                "id": "429d7d50-4ec9-4412-bd84-3276444b43d5",
+                "name": "8 oz",
+                "price": 475,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "d137a4b0-51da-462b-aec7-a3f2165b2945",
+                "name": "12 oz",
+                "price": 525,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "b05a5ef5-3879-45e2-b238-d90d9c8014d1",
+                "name": "16 oz",
+                "price": 575,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "nuts",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:58:40.967Z",
+            "categoryId": "7c83347a-d9c2-4de8-a363-98a3964776d9",
+            "description": "Two shots and silky steamed milk under a thin layer of foam.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "50234837-dccf-4049-9947-118152a33d20",
+            "name": "The Lowtide",
+            "image": "photos/lowtide.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "95e0f860-a06d-4f31-ad2a-3c98295e65c0",
+              "81a4ad96-d2d7-4069-8682-f04f8ce40269",
+              "2b519507-89a8-46b7-ab4c-733762d3a635",
+              "3276f414-8aae-4c6b-879d-58def721df8c",
+              "5097ce51-4787-4edc-a9e8-07f46c2b4226"
+            ],
+            "variants": [
+              {
+                "id": "0d3e6e2e-579d-47c7-bec8-3a608cc479da",
+                "name": "12 oz",
+                "price": 600,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "28d244f9-5eba-41d0-a54d-c72fce85a18f",
+                "name": "16 oz",
+                "price": 650,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "milk",
+                "level": "may_contain"
+              },
+              {
+                "code": "nuts",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:58:40.976Z",
+            "categoryId": "7c83347a-d9c2-4de8-a363-98a3964776d9",
+            "description": "The house latte: honey-lavender syrup, oat milk and a pinch of sea salt on the foam.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "417f565e-75b8-4d90-a08e-53c4e5ab77b1",
+            "name": "Mocha",
+            "image": "photos/mocha.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "95e0f860-a06d-4f31-ad2a-3c98295e65c0",
+              "81a4ad96-d2d7-4069-8682-f04f8ce40269",
+              "375fafb5-4c7a-4ccc-bdbb-4ec44c78e7c0",
+              "3276f414-8aae-4c6b-879d-58def721df8c",
+              "5097ce51-4787-4edc-a9e8-07f46c2b4226"
+            ],
+            "variants": [
+              {
+                "id": "a5af0ff0-1ae4-4058-8851-8ab281786ab6",
+                "name": "12 oz",
+                "price": 575,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "a6d452a7-c85a-47e1-bca6-b0757cdd70a4",
+                "name": "16 oz",
+                "price": 625,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "soybeans",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "nuts",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:58:40.983Z",
+            "categoryId": "7c83347a-d9c2-4de8-a363-98a3964776d9",
+            "description": "Dark chocolate melted into the shots, then steamed milk. Whipped cream only if you mark it.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "9f02575f-d270-43ad-9b00-f665f243d1fd",
+            "name": "Americano",
+            "image": "photos/americano.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "95e0f860-a06d-4f31-ad2a-3c98295e65c0",
+              "81a4ad96-d2d7-4069-8682-f04f8ce40269",
+              "3276f414-8aae-4c6b-879d-58def721df8c"
+            ],
+            "variants": [
+              {
+                "id": "a39eef14-c6f2-4f7b-b758-018a495168cf",
+                "name": "8 oz",
+                "price": 350,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "35dc0fb8-4723-477d-ba12-502fffbe7273",
+                "name": "12 oz",
+                "price": 400,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "c45afde0-9644-4062-8f13-1745f847d5d6",
+                "name": "16 oz",
+                "price": 450,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-21T14:58:40.990Z",
+            "categoryId": "7c83347a-d9c2-4de8-a363-98a3964776d9",
+            "description": "Two shots over hot water, or over ice.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-21T14:58:40.899Z",
+        "description": "Two shots in every drink unless you mark the cup for more. Ask for any of them iced."
+      },
+      {
+        "id": "9655cd62-1a8a-4a04-b146-4d1d32cc6d51",
+        "name": "Brewed & cold",
+        "items": [
+          {
+            "id": "03d3d6d1-d4bf-42d9-a825-4358ef701a80",
+            "name": "Drip coffee",
+            "image": "photos/drip.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "827b3575-0d82-44ff-b075-8af3bc3f13ed",
+              "272bd512-437c-45d0-a59b-500548ec42e7"
+            ],
+            "variants": [
+              {
+                "id": "a13f435a-f342-4b29-9f1c-fdf7d9618b00",
+                "name": "8 oz",
+                "price": 275,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "40069779-e40d-49db-ac72-1f62e6e32854",
+                "name": "12 oz",
+                "price": 325,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "0260e78e-1af9-4b54-877e-080091dc3f4d",
+                "name": "16 oz",
+                "price": 375,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-21T14:58:40.997Z",
+            "categoryId": "9655cd62-1a8a-4a04-b146-4d1d32cc6d51",
+            "description": "The house blend, or the single origin of the week.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "3fcafcb4-c81f-4b10-9f4c-91fb39cbcc51",
+            "name": "Pour-over",
+            "image": "photos/pour-over.jpg",
+            "price": 550,
+            "visible": true,
+            "groupIds": [
+              "c952df3c-2006-41c2-99a6-de13af4d83bb"
+            ],
+            "variants": [],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-21T14:58:41.008Z",
+            "categoryId": "9655cd62-1a8a-4a04-b146-4d1d32cc6d51",
+            "description": "One cup by hand through a paper filter. Choose the coffee.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 6,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "ef9442c1-db08-41ae-b5c8-7a6528903b0e",
+            "name": "Cold brew",
+            "image": "photos/cold-brew.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "b5d400dc-8163-4825-abf0-42616aea1ea5",
+              "ed7a2950-49f3-4528-86db-8baeff1dda2c"
+            ],
+            "variants": [
+              {
+                "id": "254f3ef3-6b9c-456e-86a6-cccc839bb1f1",
+                "name": "12 oz",
+                "price": 450,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "7b3fe423-d55e-4a88-9aa6-dee1f96a3622",
+                "name": "16 oz",
+                "price": 500,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "1b07a33d-8376-4f85-bb52-c95cdf13529a",
+                "name": "20 oz",
+                "price": 550,
+                "available": false,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "milk",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:58:41.013Z",
+            "categoryId": "9655cd62-1a8a-4a04-b146-4d1d32cc6d51",
+            "description": "Steeped for eighteen hours, poured over ice.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "e561c3ec-74e3-4cc0-8e96-0488f05b6414",
+            "name": "Iced shaken espresso",
+            "image": "photos/shaken.jpg",
+            "price": 575,
+            "visible": true,
+            "groupIds": [
+              "95e0f860-a06d-4f31-ad2a-3c98295e65c0",
+              "2b519507-89a8-46b7-ab4c-733762d3a635"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "milk",
+                "level": "may_contain"
+              },
+              {
+                "code": "nuts",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:58:41.020Z",
+            "categoryId": "9655cd62-1a8a-4a04-b146-4d1d32cc6d51",
+            "description": "Three shots shaken hard with brown sugar and ice, topped with oat milk.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-21T14:58:40.905Z",
+        "description": "Drip is brewed in small batches all morning; pour-over is made to order and takes about four minutes."
+      },
+      {
+        "id": "f0810a82-cb49-45a3-a124-a08dfd94daa5",
+        "name": "Tea & not coffee",
+        "items": [
+          {
+            "id": "23626054-3558-4f1e-8650-b77383a33605",
+            "name": "Chai latte",
+            "image": "photos/chai.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "375fafb5-4c7a-4ccc-bdbb-4ec44c78e7c0",
+              "3276f414-8aae-4c6b-879d-58def721df8c",
+              "5097ce51-4787-4edc-a9e8-07f46c2b4226"
+            ],
+            "variants": [
+              {
+                "id": "7820fb62-fde8-4d75-8687-0a9b1a529f3c",
+                "name": "12 oz",
+                "price": 525,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "8fd341cc-5078-49b8-85ca-8723bfe7b249",
+                "name": "16 oz",
+                "price": 575,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "nuts",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:58:41.035Z",
+            "categoryId": "f0810a82-cb49-45a3-a124-a08dfd94daa5",
+            "description": "Black tea simmered with ginger, cardamom and black pepper, steamed with milk.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "75c64977-1b5b-406b-87bb-8932595fa891",
+            "name": "Matcha latte",
+            "image": "photos/matcha.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "375fafb5-4c7a-4ccc-bdbb-4ec44c78e7c0",
+              "ed7a2950-49f3-4528-86db-8baeff1dda2c",
+              "3276f414-8aae-4c6b-879d-58def721df8c"
+            ],
+            "variants": [
+              {
+                "id": "b2aed16b-a808-443a-bcbb-fbba50c77c74",
+                "name": "12 oz",
+                "price": 575,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "2c8310d4-b4c1-4477-a77f-95796a6091f0",
+                "name": "16 oz",
+                "price": 625,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "nuts",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:58:41.041Z",
+            "categoryId": "f0810a82-cb49-45a3-a124-a08dfd94daa5",
+            "description": "Ceremonial-grade matcha whisked to order with steamed milk.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "665acd7a-68de-4578-bc64-6f7ae4e7d658",
+            "name": "Hot chocolate",
+            "image": "photos/hot-chocolate.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "375fafb5-4c7a-4ccc-bdbb-4ec44c78e7c0",
+              "5097ce51-4787-4edc-a9e8-07f46c2b4226"
+            ],
+            "variants": [
+              {
+                "id": "6b391ac5-5c61-4cc7-9fa5-98fb32a11130",
+                "name": "8 oz",
+                "price": 400,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "2ec34c89-f21a-4883-8f41-ae1b67be8b19",
+                "name": "12 oz",
+                "price": 450,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "soybeans",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "nuts",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:58:41.046Z",
+            "categoryId": "f0810a82-cb49-45a3-a124-a08dfd94daa5",
+            "description": "Dark chocolate and steamed milk.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "3a3fa4d4-f049-49e0-a361-48601f160e78",
+            "name": "Loose-leaf tea",
+            "image": "photos/tea.jpg",
+            "price": 375,
+            "visible": true,
+            "groupIds": [
+              "e343ab08-eb59-4882-b6ec-ce084e91dbf4"
+            ],
+            "variants": [],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-21T14:58:41.052Z",
+            "categoryId": "f0810a82-cb49-45a3-a124-a08dfd94daa5",
+            "description": "A full pot for one, brewed at the right heat for the leaf.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-21T14:58:40.909Z",
+        "description": "Loose-leaf tea, chai and matcha, steamed like everything else."
+      },
+      {
+        "id": "46ec6d40-494d-42f8-b9b9-ced7274d1dd0",
+        "name": "Bakery case",
+        "items": [
+          {
+            "id": "1c5fc824-f007-4289-84fb-2f49984499fe",
+            "name": "Butter croissant",
+            "image": "photos/croissant.jpg",
+            "price": 425,
+            "visible": true,
+            "groupIds": [
+              "ed38e4f0-53be-4485-91fd-f10ef527ac08"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:58:41.057Z",
+            "categoryId": "46ec6d40-494d-42f8-b9b9-ced7274d1dd0",
+            "description": "Laminated with cultured butter, shattering on the outside.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "d56dce4e-8f4f-4c8b-82ce-185f602df659",
+            "name": "Morning bun",
+            "image": "photos/morning-bun.jpg",
+            "price": 475,
+            "visible": true,
+            "groupIds": [
+              "ed38e4f0-53be-4485-91fd-f10ef527ac08"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "nuts",
+                "level": "may_contain"
+              }
+            ],
+            "available": false,
+            "updatedAt": "2026-12-21T14:58:41.173Z",
+            "categoryId": "46ec6d40-494d-42f8-b9b9-ced7274d1dd0",
+            "description": "Croissant dough rolled with orange zest and cinnamon sugar.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "ff73eb2e-a851-40cb-a4a0-4f87dc245040",
+            "name": "Cardamom knot",
+            "image": "photos/cardamom-knot.jpg",
+            "price": 475,
+            "visible": true,
+            "groupIds": [
+              "ed38e4f0-53be-4485-91fd-f10ef527ac08"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:58:41.073Z",
+            "categoryId": "46ec6d40-494d-42f8-b9b9-ced7274d1dd0",
+            "description": "A twisted bun of cardamom and brown butter, glazed with sugar syrup.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "0ed37285-5c0e-4406-8c0d-5c496a2bfc7b",
+            "name": "Marionberry scone",
+            "image": "photos/scone.jpg",
+            "price": 425,
+            "visible": true,
+            "groupIds": [
+              "ed38e4f0-53be-4485-91fd-f10ef527ac08"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:58:41.079Z",
+            "categoryId": "46ec6d40-494d-42f8-b9b9-ced7274d1dd0",
+            "description": "Tender and crumbly, with whole berries and a lemon glaze.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "97cef6f0-71ea-450c-baa3-1206dface825",
+            "name": "Banana-walnut bread",
+            "image": "photos/banana-bread.jpg",
+            "price": 395,
+            "visible": true,
+            "groupIds": [
+              "ed38e4f0-53be-4485-91fd-f10ef527ac08"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "nuts",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:58:41.085Z",
+            "categoryId": "46ec6d40-494d-42f8-b9b9-ced7274d1dd0",
+            "description": "A thick slice, warmed on request.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "c8b79c00-a611-4bba-be3e-866991e0cc37",
+            "name": "Oat chocolate-chip cookie",
+            "image": "photos/cookie.jpg",
+            "price": 325,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "nuts",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:58:41.091Z",
+            "categoryId": "46ec6d40-494d-42f8-b9b9-ced7274d1dd0",
+            "description": "Chewy, with dark chocolate and flaky salt.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-21T14:58:40.913Z",
+        "description": "Baked before dawn by a bakery two blocks up the hill and brought down still warm."
+      },
+      {
+        "id": "01a66e3f-30f7-4aa9-acd3-77429b4f640d",
+        "name": "Breakfast",
+        "items": [
+          {
+            "id": "a632f30a-ea08-4181-a8f5-be8ccc6ce3cd",
+            "name": "Egg & cheddar sandwich",
+            "image": "photos/egg-sandwich.jpg",
+            "price": 750,
+            "visible": true,
+            "groupIds": [
+              "f83edd55-a743-487e-883b-52b5ff4e7e99",
+              "3e374521-f39c-4fd1-ae81-73bf5d1590d1"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:58:41.101Z",
+            "categoryId": "01a66e3f-30f7-4aa9-acd3-77429b4f640d",
+            "description": "A folded egg, sharp cheddar and chive aioli on a toasted English muffin.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "9f22aa76-52d2-4ae9-a6c3-40c506858810",
+            "name": "Smoked salmon bagel",
+            "image": "photos/bagel.jpg",
+            "price": 1150,
+            "visible": true,
+            "groupIds": [
+              "40cb37ea-5d76-455f-b864-2d67bc4b2664"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "fish",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:58:41.107Z",
+            "categoryId": "01a66e3f-30f7-4aa9-acd3-77429b4f640d",
+            "description": "Cold-smoked salmon, scallion cream cheese, capers, red onion and dill.",
+            "dietaryTags": [],
+            "maxQuantity": 6,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "554464bc-218d-4ec6-8294-138cdb53789a",
+            "name": "Avocado toast",
+            "image": "photos/avocado-toast.jpg",
+            "price": 950,
+            "visible": true,
+            "groupIds": [
+              "7babc6c8-2a37-46e3-80e1-6c5fa7983ffa"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:58:41.111Z",
+            "categoryId": "01a66e3f-30f7-4aa9-acd3-77429b4f640d",
+            "description": "Grilled sourdough, smashed avocado, chili crisp, lemon and flaky salt.",
+            "dietaryTags": [
+              "vegan"
+            ],
+            "maxQuantity": 6,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "2586e424-0a76-4d69-bde4-640184d71a54",
+            "name": "Steel-cut oats",
+            "image": "photos/oats.jpg",
+            "price": 650,
+            "visible": true,
+            "groupIds": [
+              "085d9764-8baa-4920-a3da-506e62fec940"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "nuts",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-21T14:58:41.116Z",
+            "categoryId": "01a66e3f-30f7-4aa9-acd3-77429b4f640d",
+            "description": "Slow-cooked with a pinch of salt. Add what you like on top.",
+            "dietaryTags": [
+              "vegan",
+              "dairy_free"
+            ],
+            "maxQuantity": 6,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-21T14:58:40.918Z",
+        "description": "Made to order on the back counter. Sandwiches take about eight minutes."
+      },
+      {
+        "id": "92e0ad3c-c2e7-4b28-9563-4bf989ea9683",
+        "name": "Beans",
+        "items": [
+          {
+            "id": "69cc3d6a-6b3d-4446-8ffa-0d4731d32536",
+            "name": "House blend, 12 oz bag",
+            "image": "photos/beans.jpg",
+            "price": 1700,
+            "visible": true,
+            "groupIds": [
+              "1fa06350-3b9e-44cd-afba-54d47877c2d4"
+            ],
+            "variants": [],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-21T14:58:41.121Z",
+            "categoryId": "92e0ad3c-c2e7-4b28-9563-4bf989ea9683",
+            "description": "Chocolate, toasted almond and orange peel. The coffee in every espresso drink here.",
+            "dietaryTags": [],
+            "maxQuantity": 6,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": false
+          },
+          {
+            "id": "fa682ef7-5606-480c-8426-392484a27080",
+            "name": "Single origin, 12 oz bag",
+            "image": "photos/beans.jpg",
+            "price": 2100,
+            "visible": true,
+            "groupIds": [
+              "1fa06350-3b9e-44cd-afba-54d47877c2d4"
+            ],
+            "variants": [],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-21T14:58:41.126Z",
+            "categoryId": "92e0ad3c-c2e7-4b28-9563-4bf989ea9683",
+            "description": "Ethiopia, Guji: peach, jasmine and black tea. Changes with the season.",
+            "dietaryTags": [],
+            "maxQuantity": 6,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": false
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-21T14:58:40.922Z",
+        "description": "Roasted every Tuesday. Ground to order for the way you brew at home."
+      }
+    ],
+    "dietaryTags": [
+      {
+        "code": "vegetarian",
+        "label": "Vegetarian",
+        "usedBy": 16,
+        "builtin": true
+      },
+      {
+        "code": "vegan",
+        "label": "Vegan",
+        "usedBy": 8,
+        "builtin": true
+      },
+      {
+        "code": "gluten_free",
+        "label": "Gluten-free",
+        "usedBy": 6,
+        "builtin": true
+      },
+      {
+        "code": "dairy_free",
+        "label": "Dairy-free",
+        "usedBy": 1,
+        "builtin": true
+      },
+      {
+        "code": "halal",
+        "label": "Halal",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "kosher",
+        "label": "Kosher",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "spicy",
+        "label": "Spicy",
+        "usedBy": 0,
+        "builtin": true
+      }
+    ],
+    "nextOpening": "2026-12-22T14:30:00.000Z",
+    "modifierGroups": [
+      {
+        "id": "3e374521-f39c-4fd1-ae81-73bf5d1590d1",
+        "max": 3,
+        "min": 0,
+        "name": "Add to it",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "4e585fa9-577c-425e-adbd-d5b36efb597b",
+            "name": "Bacon",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 250,
+            "availableAgainAt": null
+          },
+          {
+            "id": "8b0feac5-0075-488f-af89-d096dc05b407",
+            "name": "Avocado",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 200,
+            "availableAgainAt": null
+          },
+          {
+            "id": "16de2304-9024-47e7-a849-8032fe388925",
+            "name": "Extra egg",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 150,
+            "availableAgainAt": null
+          },
+          {
+            "id": "0444b570-5c73-485d-984f-0cc5ff1c0a35",
+            "name": "Hot sauce",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T14:58:40.866Z",
+        "description": "Up to three."
+      },
+      {
+        "id": "7babc6c8-2a37-46e3-80e1-6c5fa7983ffa",
+        "max": 2,
+        "min": 0,
+        "name": "Add to it",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "fdd50969-c863-4261-9657-5cc10be924bd",
+            "name": "Soft egg",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 150,
+            "availableAgainAt": null
+          },
+          {
+            "id": "21018aea-f7b4-4377-a5b3-457baac47658",
+            "name": "Bacon",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 250,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T14:58:40.880Z",
+        "description": "Up to two."
+      },
+      {
+        "id": "40cb37ea-5d76-455f-b864-2d67bc4b2664",
+        "max": 1,
+        "min": 1,
+        "name": "Bagel",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "11065153-3302-4d8a-8a23-f04b0ff8813e",
+            "name": "Everything",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "c5bf6a38-3461-4810-9010-22f9a61f42e6",
+            "name": "Plain",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "7131cb8b-13eb-4d5c-b74b-cc2f5c80051c",
+            "name": "Sesame",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T14:58:40.875Z",
+        "description": ""
+      },
+      {
+        "id": "f83edd55-a743-487e-883b-52b5ff4e7e99",
+        "max": 1,
+        "min": 1,
+        "name": "Bread",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "4fbe132f-a02f-4998-af9e-8fa4f144b793",
+            "name": "English muffin",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "cc26dd7e-1638-4b26-8604-176fd47ea946",
+            "name": "Sourdough",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "f70f3a1e-a5fd-4438-9896-bf80c7500758",
+            "name": "Gluten-free bun",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 150,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T14:58:40.860Z",
+        "description": ""
+      },
+      {
+        "id": "5097ce51-4787-4edc-a9e8-07f46c2b4226",
+        "max": 3,
+        "min": 0,
+        "name": "Custom",
+        "usedBy": 6,
+        "options": [
+          {
+            "id": "7b70d568-4228-4459-ad20-e56f0d03212c",
+            "name": "Extra hot",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "78bb8379-bcb3-4b46-8c39-ac2b0cdf5e38",
+            "name": "Extra foam",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "cd6a5ea3-d900-4a44-ae2f-b22d0bb9fcb2",
+            "name": "No foam",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "b88d04a5-771e-4a63-a758-04c1a7d9cebc",
+            "name": "Light ice",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "6f7271d3-945b-4006-8ea0-d3e6a5f8d860",
+            "name": "Cinnamon on top",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "99d6a604-35aa-4c18-86dd-9c9ec92f905a",
+            "name": "Whipped cream",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 50,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T14:58:40.815Z",
+        "description": "Up to three."
+      },
+      {
+        "id": "95e0f860-a06d-4f31-ad2a-3c98295e65c0",
+        "max": 1,
+        "min": 1,
+        "name": "Decaf",
+        "usedBy": 8,
+        "options": [
+          {
+            "id": "c8341b31-ca13-423a-937d-387e25fb1f53",
+            "name": "Regular",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "26de56d8-6203-441a-8f3e-05c67f894aeb",
+            "name": "Half-caf",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "b042cc41-ae18-4dd4-a101-301d9bdb3888",
+            "name": "Decaf",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T14:58:40.778Z",
+        "description": ""
+      },
+      {
+        "id": "1fa06350-3b9e-44cd-afba-54d47877c2d4",
+        "max": 1,
+        "min": 1,
+        "name": "Grind",
+        "usedBy": 2,
+        "options": [
+          {
+            "id": "5078aff4-b76a-4851-9646-1fe5d422e3f0",
+            "name": "Whole bean",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "f61c9849-1b00-4c0f-9aa5-f0d0c4ad1555",
+            "name": "Espresso",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "1d156134-974d-45f3-a4de-39d97725dfca",
+            "name": "Drip",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "80a432f0-222f-402e-82a4-e978b6454776",
+            "name": "Pour-over",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "4401af00-cc58-457a-bbca-8b90e32ef01d",
+            "name": "French press",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T14:58:40.890Z",
+        "description": ""
+      },
+      {
+        "id": "3276f414-8aae-4c6b-879d-58def721df8c",
+        "max": 1,
+        "min": 1,
+        "name": "Hot or iced",
+        "usedBy": 6,
+        "options": [
+          {
+            "id": "d3017c92-d142-4a1b-8db8-7326c2822471",
+            "name": "Hot",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "6f7c8d94-6a58-4689-b340-09cf9c69d483",
+            "name": "Iced",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T14:58:40.821Z",
+        "description": ""
+      },
+      {
+        "id": "2b519507-89a8-46b7-ab4c-733762d3a635",
+        "max": 1,
+        "min": 1,
+        "name": "Milk",
+        "usedBy": 2,
+        "options": [
+          {
+            "id": "cac871bf-7f61-4c97-8fe8-dd76914bbef4",
+            "name": "Oat",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "fc673452-6c3f-4b6b-834d-7aa4e230cbff",
+            "name": "Whole",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "eb61eb32-f9c1-4f2b-a52f-93b1b11c9f01",
+            "name": "2%",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "1de97ec4-4924-4541-bcec-1be679b9209a",
+            "name": "Almond",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T14:58:40.810Z",
+        "description": "Made with oat milk; change it if you like."
+      },
+      {
+        "id": "375fafb5-4c7a-4ccc-bdbb-4ec44c78e7c0",
+        "max": 1,
+        "min": 1,
+        "name": "Milk",
+        "usedBy": 7,
+        "options": [
+          {
+            "id": "73e28318-55ec-4d97-9857-737a898ef3cd",
+            "name": "Whole",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "0191dbf6-a4d3-46be-9f09-8893d900d1f6",
+            "name": "2%",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "fd81a41c-67e4-42e7-904d-a2bf073dc0d2",
+            "name": "Nonfat",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "446c2d96-5b93-428e-b4fc-5e8d144bfa5b",
+            "name": "Oat",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 80,
+            "availableAgainAt": null
+          },
+          {
+            "id": "9e7557ae-493e-47f3-bf66-fb5e1467d94e",
+            "name": "Almond",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 80,
+            "availableAgainAt": null
+          },
+          {
+            "id": "5993125c-9f6e-483f-b731-6785dd835d7e",
+            "name": "Breve",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 60,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T14:58:40.801Z",
+        "description": "Oat and almond are steamed in their own pitchers."
+      },
+      {
+        "id": "c952df3c-2006-41c2-99a6-de13af4d83bb",
+        "max": 1,
+        "min": 1,
+        "name": "Origin",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "ab9a0afa-1d0c-43b4-8569-81c9022493ba",
+            "name": "Ethiopia, Guji",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "1567e01d-f3a7-41c0-8efd-9fbabb3638d1",
+            "name": "Colombia, Huila",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "64719f25-4d3b-4afd-9721-11ea0e019dbb",
+            "name": "Guatemala, Huehuetenango",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 50,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T14:58:40.841Z",
+        "description": ""
+      },
+      {
+        "id": "827b3575-0d82-44ff-b075-8af3bc3f13ed",
+        "max": 1,
+        "min": 1,
+        "name": "Roast",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "add43876-5337-44aa-84b5-60be56493514",
+            "name": "House blend",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "6f047242-1b16-4877-af34-ae84091c23cc",
+            "name": "Decaf blend",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "20785354-ed80-4dc0-a762-e4ebfe9c6e43",
+            "name": "Single origin",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 50,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T14:58:40.829Z",
+        "description": ""
+      },
+      {
+        "id": "272bd512-437c-45d0-a59b-500548ec42e7",
+        "max": 1,
+        "min": 1,
+        "name": "Room",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "d1e241b6-4dd4-43ab-8f0f-724c847f808f",
+            "name": "No room",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "8fa3e480-4b6a-4132-8896-92d213851cee",
+            "name": "Leave room for milk",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T14:58:40.836Z",
+        "description": ""
+      },
+      {
+        "id": "81a4ad96-d2d7-4069-8682-f04f8ce40269",
+        "max": 1,
+        "min": 1,
+        "name": "Shots",
+        "usedBy": 6,
+        "options": [
+          {
+            "id": "1036ed3a-d2ff-4ebe-bcb2-ec86d3439e16",
+            "name": "Double",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "c4f6d10d-f4a2-48d6-a377-7264b8bd3e7a",
+            "name": "Triple",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 100,
+            "availableAgainAt": null
+          },
+          {
+            "id": "0361f607-732f-43fe-9dfd-79625ebffe1b",
+            "name": "Quad",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 200,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T14:58:40.788Z",
+        "description": "Every espresso drink starts with two."
+      },
+      {
+        "id": "b5d400dc-8163-4825-abf0-42616aea1ea5",
+        "max": 1,
+        "min": 1,
+        "name": "Splash",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "4496b620-8291-47bb-a37b-35ec22353eec",
+            "name": "Black",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "3938cb5c-6716-4ce3-8dc3-507fdfe98e8a",
+            "name": "Splash of whole",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "d6bea96f-bd29-419e-97cd-5906a62e3de8",
+            "name": "Splash of oat",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 50,
+            "availableAgainAt": null
+          },
+          {
+            "id": "2b816815-376f-49cf-bda8-aa853bf107c2",
+            "name": "Sweet cream",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T14:58:40.845Z",
+        "description": ""
+      },
+      {
+        "id": "ed7a2950-49f3-4528-86db-8baeff1dda2c",
+        "max": 2,
+        "min": 0,
+        "name": "Syrup",
+        "usedBy": 3,
+        "options": [
+          {
+            "id": "c9ac6da8-c4e9-4205-a713-f50c76b6d18e",
+            "name": "Vanilla bean",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          },
+          {
+            "id": "0e4b45a8-e87e-41a9-9c05-5e4228580c33",
+            "name": "Caramel",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          },
+          {
+            "id": "501eef43-bd89-4f27-b5ce-d50d34a889d6",
+            "name": "Honey lavender",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 90,
+            "availableAgainAt": null
+          },
+          {
+            "id": "62bd285b-dae3-45af-9846-208ad5c49ab7",
+            "name": "Brown sugar",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          },
+          {
+            "id": "187c0bb2-ff2f-40fe-8b2b-976eaffdb94f",
+            "name": "Sugar-free vanilla",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T14:58:40.794Z",
+        "description": "Up to two, made here."
+      },
+      {
+        "id": "e343ab08-eb59-4882-b6ec-ce084e91dbf4",
+        "max": 1,
+        "min": 1,
+        "name": "Tea",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "8dbe35eb-1df1-4691-b90f-dbee4ef4ad76",
+            "name": "Earl Grey",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "ceccd910-5b02-4db5-a148-ab614a0a8775",
+            "name": "Jasmine green",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "305dfc69-7fec-4e7a-aa64-1acd259fe3f7",
+            "name": "Sencha",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "4c3ea1d5-c58d-4f32-848e-0819c1042dc1",
+            "name": "Chamomile",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "6cecffab-ab9c-41d5-91cd-c4f65c6b8e84",
+            "name": "Peppermint",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T14:58:40.850Z",
+        "description": ""
+      },
+      {
+        "id": "085d9764-8baa-4920-a3da-506e62fec940",
+        "max": 3,
+        "min": 0,
+        "name": "Toppings",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "632de0ac-ee3b-4a4f-81df-0ef7f9fea581",
+            "name": "Brown sugar",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "d2612e58-adb4-4385-bac8-46fab7c3163d",
+            "name": "Toasted walnuts",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          },
+          {
+            "id": "6f030139-45ce-4205-921b-08fe4353bdbd",
+            "name": "Blueberries",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 100,
+            "availableAgainAt": null
+          },
+          {
+            "id": "13b435a1-3ded-4c04-85d6-f60a54ca05a5",
+            "name": "Steamed oat milk",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 50,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T14:58:40.885Z",
+        "description": "Up to three."
+      },
+      {
+        "id": "ed38e4f0-53be-4485-91fd-f10ef527ac08",
+        "max": 1,
+        "min": 1,
+        "name": "Warmed",
+        "usedBy": 5,
+        "options": [
+          {
+            "id": "c909c53d-0ec6-4d47-9df7-ccb4821790ad",
+            "name": "As it comes",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "8f19fa4e-c159-4ef1-9c8e-f484cf986462",
+            "name": "Warmed",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-21T14:58:40.855Z",
+        "description": ""
+      }
+    ]
+  },
+  "settings": {
+    "businessName": "Lowtide Coffee Bar",
+    "phone": "+12065550148",
+    "email": "hello@lowtide-coffee.example",
+    "addressLine1": "3418 Tidewater Lane N",
+    "addressLine2": null,
+    "locality": "Seattle",
+    "region": "WA",
+    "postcode": "98103",
+    "countryCode": "US",
+    "currency": "USD",
+    "locale": "en-US",
+    "timeZone": "America/Los_Angeles",
+    "taxMode": "exclusive",
+    "taxRatePpm": 103500,
+    "taxLabel": "Sales tax",
+    "taxDeliveryFee": false,
+    "acceptanceMode": "manual",
+    "acceptanceExpiryMinutes": 5,
+    "emailRequired": true,
+    "pickupEnabled": true,
+    "pickupPrepMinutes": 6,
+    "pickupMinimum": 0,
+    "deliveryEnabled": true,
+    "deliveryPrepMinutes": 30,
+    "laterTodayEnabled": true,
+    "scheduledDaysAhead": 2,
+    "slotMinutes": 10,
+    "slotCapacity": null,
+    "maxLines": 30,
+    "maxQuantityPerLine": 50,
+    "maxItemsPerOrder": 200,
+    "maxOpenOrdersPerPhone": 3,
+    "ordersPerHourCap": 200,
+    "retentionDays": 90,
+    "trackingAccessDays": 7
+  },
+  "configuration": {
+    "hours": {
+      "opening": [
+        {
+          "opens": "06:30",
+          "closes": "17:00",
+          "weekday": 1
+        },
+        {
+          "opens": "06:30",
+          "closes": "17:00",
+          "weekday": 2
+        },
+        {
+          "opens": "06:30",
+          "closes": "17:00",
+          "weekday": 3
+        },
+        {
+          "opens": "06:30",
+          "closes": "17:00",
+          "weekday": 4
+        },
+        {
+          "opens": "06:30",
+          "closes": "17:00",
+          "weekday": 5
+        },
+        {
+          "opens": "07:00",
+          "closes": "17:00",
+          "weekday": 6
+        },
+        {
+          "opens": "07:30",
+          "closes": "16:00",
+          "weekday": 7
+        }
+      ],
+      "ordering": [
+        {
+          "opens": "06:30",
+          "closes": "16:45",
+          "weekday": 1
+        },
+        {
+          "opens": "06:30",
+          "closes": "16:45",
+          "weekday": 2
+        },
+        {
+          "opens": "06:30",
+          "closes": "16:45",
+          "weekday": 3
+        },
+        {
+          "opens": "06:30",
+          "closes": "16:45",
+          "weekday": 4
+        },
+        {
+          "opens": "06:30",
+          "closes": "16:45",
+          "weekday": 5
+        },
+        {
+          "opens": "07:00",
+          "closes": "16:45",
+          "weekday": 6
+        },
+        {
+          "opens": "07:30",
+          "closes": "15:45",
+          "weekday": 7
+        }
+      ]
+    },
+    "closures": [],
+    "deliveryZones": [
+      {
+        "id": "5904a3a5-6251-4bd2-bbbe-b836b12e6f7d",
+        "fee": 199,
+        "name": "Fremont",
+        "active": true,
+        "minimum": 1200,
+        "freeOver": 3000,
+        "postcodes": [],
+        "updatedAt": "2026-12-21T14:58:40.735Z"
+      },
+      {
+        "id": "a882c552-20a3-4c33-8575-5cbab1aedeae",
+        "fee": 299,
+        "name": "Wallingford",
+        "active": true,
+        "minimum": 1500,
+        "freeOver": null,
+        "postcodes": [],
+        "updatedAt": "2026-12-21T14:58:40.745Z"
+      },
+      {
+        "id": "9028ea1c-5c42-4655-b04d-cda8ffc2a185",
+        "fee": 399,
+        "name": "Ballard",
+        "active": true,
+        "minimum": 2000,
+        "freeOver": null,
+        "postcodes": [
+          {
+            "match": "exact",
+            "postcode": "98107"
+          }
+        ],
+        "updatedAt": "2026-12-21T14:58:40.750Z"
+      },
+      {
+        "id": "eb72ccdc-2751-4983-aef4-570af67f798d",
+        "fee": 499,
+        "name": "Queen Anne",
+        "active": false,
+        "minimum": 2500,
+        "freeOver": null,
+        "postcodes": [
+          {
+            "match": "exact",
+            "postcode": "98109"
+          }
+        ],
+        "updatedAt": "2026-12-21T14:58:40.756Z"
+      }
+    ],
+    "paymentMethods": [
+      {
+        "code": "cash",
+        "kind": "offline",
+        "pickup": true,
+        "enabled": true,
+        "delivery": true,
+        "available": true
+      },
+      {
+        "code": "card_in_person",
+        "kind": "offline",
+        "pickup": true,
+        "enabled": true,
+        "delivery": true,
+        "available": true
+      },
+      {
+        "code": "online",
+        "kind": "online",
+        "pickup": true,
+        "enabled": false,
+        "delivery": true,
+        "available": false
+      }
+    ]
+  }
+}

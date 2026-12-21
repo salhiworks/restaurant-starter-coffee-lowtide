@@ -1,0 +1,31 @@
+{
+  "items": {
+    "Latte": "photos/latte.jpg",
+    "Espresso": "photos/espresso.jpg",
+    "Cortado": "photos/cortado.jpg",
+    "Cappuccino": "photos/cappuccino.jpg",
+    "The Lowtide": "photos/lowtide.jpg",
+    "Mocha": "photos/mocha.jpg",
+    "Americano": "photos/americano.jpg",
+    "Drip coffee": "photos/drip.jpg",
+    "Pour-over": "photos/pour-over.jpg",
+    "Cold brew": "photos/cold-brew.jpg",
+    "Iced shaken espresso": "photos/shaken.jpg",
+    "Chai latte": "photos/chai.jpg",
+    "Matcha latte": "photos/matcha.jpg",
+    "Hot chocolate": "photos/hot-chocolate.jpg",
+    "Loose-leaf tea": "photos/tea.jpg",
+    "Butter croissant": "photos/croissant.jpg",
+    "Morning bun": "photos/morning-bun.jpg",
+    "Cardamom knot": "photos/cardamom-knot.jpg",
+    "Marionberry scone": "photos/scone.jpg",
+    "Banana-walnut bread": "photos/banana-bread.jpg",
+    "Oat chocolate-chip cookie": "photos/cookie.jpg",
+    "Egg & cheddar sandwich": "photos/egg-sandwich.jpg",
+    "Smoked salmon bagel": "photos/bagel.jpg",
+    "Avocado toast": "photos/avocado-toast.jpg",
+    "Steel-cut oats": "photos/oats.jpg",
+    "House blend, 12 oz bag": "photos/beans.jpg",
+    "Single origin, 12 oz bag": "photos/beans.jpg"
+  }
+}
