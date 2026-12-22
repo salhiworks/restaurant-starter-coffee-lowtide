@@ -79,7 +79,47 @@ try {
   await call('restaurant_admin_save_payment_methods', { p_methods: [{ code: 'cash', enabled: true, pickup: true, delivery: true }, { code: 'card_in_person', enabled: true, pickup: true, delivery: true }] });
 
   // ---- Option groups: the boxes printed down the side of the cup ------------
-  const group = async (g) => (await call('restaurant_admin_save_modifier_group', { p_group: g })).id;
+  // What an option brings into a dish. Every dish that offers it says "may contain",
+  // so a choice never adds an allergen the page did not mention.
+  const BRINGS = {
+    '2%': ['milk'],
+    'Almond': ['nuts'],
+    'Breve': ['milk'],
+    'English muffin': ['gluten', 'milk'],
+    'Everything': ['gluten', 'sesame'],
+    'Extra egg': ['eggs'],
+    'Nonfat': ['milk'],
+    'Oat': ['gluten'],
+    'Plain': ['gluten'],
+    'Sesame': ['gluten', 'sesame'],
+    'Soft egg': ['eggs'],
+    'Sourdough': ['gluten'],
+    'Splash of oat': ['gluten'],
+    'Splash of whole': ['milk'],
+    'Steamed oat milk': ['gluten'],
+    'Sweet cream': ['milk'],
+    'Toasted walnuts': ['nuts'],
+    'Whipped cream': ['milk'],
+    'Whole': ['milk'],
+  };
+  const broughtBy = new Map();
+  const group = async (g) => {
+    const { id } = await call('restaurant_admin_save_modifier_group', { p_group: g });
+    broughtBy.set(id, g.options.flatMap((x) => BRINGS[x.name] ?? []));
+    return id;
+  };
+  const withOptions = (i) => {
+    if (!i.allergens) return i;
+    const stated = new Set(i.allergens.map((x) => x.code));
+    const added = [...new Set((i.groupIds ?? []).flatMap((id) => broughtBy.get(id) ?? []))].filter((code) => !stated.has(code));
+    // A dish is not called gluten-free or dairy-free when one of its own options is not.
+    const off = [added.includes('gluten') && 'gluten_free', added.includes('milk') && 'dairy_free'];
+    return {
+      ...i,
+      allergens: [...i.allergens, ...added.map((code) => ({ code, level: 'may_contain' }))],
+      ...(i.dietaryTags ? { dietaryTags: i.dietaryTags.filter((tag) => !off.includes(tag)) } : {}),
+    };
+  };
   const o = (name, priceDelta = 0, isDefault = false) => ({ name, priceDelta, isDefault });
   const decaf = await group({ name: 'Decaf', min: 1, max: 1, options: [o('Regular', 0, true), o('Half-caf'), o('Decaf')] });
   const shots = await group({ name: 'Shots', description: 'Every espresso drink starts with two.', min: 1, max: 1, options: [o('Double', 0, true), o('Triple', 100), o('Quad', 200)] });
@@ -114,7 +154,7 @@ try {
   const A = (codes, may = []) => ({ allergenInfo: 'provided', allergens: [...codes.map((code) => ({ code, level: 'contains' })), ...may.map((code) => ({ code, level: 'may_contain' }))] });
   const v = (name, price) => ({ name, price });
   const ids = {};
-  const item = async (i) => { ids[i.name] = (await call('restaurant_admin_save_item', { p_item: { allowInstructions: true, ...i } })).id; return ids[i.name]; };
+  const item = async (i) => { ids[i.name] = (await call('restaurant_admin_save_item', { p_item: { allowInstructions: true, ...withOptions(i) } })).id; return ids[i.name]; };
   const VG = ['vegan', 'gluten_free'];
   const MILK = [['milk'], ['nuts']]; // steamed milk; almond milk is steamed on the same wand
 

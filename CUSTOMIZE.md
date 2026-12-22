@@ -12,6 +12,9 @@ few things are set once in the files, before the first deploy.
   cup are made from these names: a size's number (`12 oz` → `12`), a short
   word as it is (`Oat` → `OAT`), a longer one shortened (`Almond` → `ALM`,
   `Extra hot` → `XH`). Name choices as a barista would say them.
+- **Allergens** are set per item. An item should list everything its choices can
+  bring too (a milk, a dip, an extra, a bread), as "may contain" when it depends
+  on the choice. The demo's menu is fictional: enter what your own recipes hold.
 - **Menu pictures:** add a photograph of your own to each item in the Menu
   section. Until an item has one, its frame shows the item's mark written in
   marker (`Cardamom knot` → `CK`), so a new menu never shows empty boxes.
